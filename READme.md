@@ -4,6 +4,8 @@ Autor: **Isaac Yael Zaragoza Oldendorff**
 Matricula : **A00837859**
 Fecha : **21 de Noviembre del 2025** 
 
+Link al repositorio de github : https://github.com/ZaragozaIsaac/TC3007C---Deep-Learning-Proyecto.git
+
 Este proyecto implementa un sistema de reconocimiento de lenguaje de señas americano (ASL) basado en:
 
 - Landmarks de la mano obtenidos con **MediaPipe Hands**.
